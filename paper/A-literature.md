@@ -535,9 +535,79 @@ before citing.
 
 ## Liebesman & Magidor (2019), "Copredication, counting, and criteria of individuation: a response to Gotham", *Journal of Semantics* 36(3): 549-561
 
-Not read: no copy available. To be cited as the start of the exchange
-that Gotham (2022) answers and Liebesman & Magidor (2026, above)
-continues.
+Read in full. The start of the exchange that Gotham (2022) answers and
+Liebesman & Magidor (2025, below; 2026, above) continue.
+
+- **Target.** Gotham (2017): books as sums of a volume and a text, with
+  predicates supplying the criteria.
+- **Counting objections** (§4, pp. 557-561). "Three books are on the
+  table" has two readings, but his theory gives one. Making "on the
+  table" ambiguous needs many readings (editions, translations), and
+  still fails for "One book and two pens are on the table" ((29)).
+- **"Every"** (p. 555, n. 9). John has read only *War and Peace*, and
+  the library holds a copy. "Every book John mastered is in the library"
+  should be true, but a second copy elsewhere falsifies it.
+- "Most" is not discussed.
+
+## Liebesman & Magidor (2023), "Copredication and meaning transfer", *Journal of Semantics* 40: 69-91
+
+Read in full. Against explaining copredication by reinterpreting a
+predicate, as Gotham (2022) does for "one book is on the shelf".
+
+- **Same distribution, different predicate** (p. 76, (16)-(18), n. 9;
+  again p. 81). Some copies of *War and Peace* are on the shelf and
+  wrinkled, the rest on the counter and pristine. "War and Peace is on
+  the shelf" has a true reading; "War and Peace is wrinkled" has none,
+  and would not even if every copy were wrinkled. So two physical
+  predicates true of the same copies can differ in whether the text has
+  the property.
+- **Default** (p. 87). In a neutral context it is "more natural" to read
+  *book* as physical copies, even with "on the shelf".
+- "Most" is not discussed.
+
+## Liebesman & Magidor (2025), *Property Versatility and Copredication*, OUP, ch. 3, "Gotham's theory of copredication", pp. 64-95
+
+Read: ch. 3 only. Ch. 9, §4 gives their full case against double
+distinctness and has not been read.
+
+- **Against double distinctness** (pp. 80-81, (21)): ten wrinkled copies
+  of *War and Peace* and two of *Wuthering Heights*. "Exactly one
+  wrinkled book is by Tolstoy" has, "to our ear", no true reading;
+  Gotham's theory makes it true. (Also in the 2026 article, (37).)
+- **Which properties a text has** (pp. 88-90): a text can be picked up,
+  but it is not coffee-stained "even if all of its copies accidentally
+  are".
+- "Most" is not discussed.
+
+## Gotham (2014), *Copredication, quantification and individuation*, PhD thesis, UCL
+
+Read: pp. 28-47, 61-91, 95-107, 118-125 and 157-161.
+
+- **Other determiners** (§3.2, pp. 64-67): "fewer than n" and "exactly
+  n" are built from "at least n" and "more than n" ((13)-(23)). "Most"
+  is (24): some plurality that is P and Q and distinct under the
+  criteria of both is larger than half of every plurality of P's
+  distinct under those criteria. That is our `most` over `countF`. "Other
+  proportional quantifiers should be similarly definable" (p. 67). "All"
+  and "every" use no criterion.
+- **An entailment as a test** (pp. 101-102, (18)-(21)): "Fred picked up
+  and mastered three books" entails "Fred picked up three books", and he
+  counts it against Asher's theory that it does not predict this.
+- **One text, one heavy and one light copy** (pp. 79-80, (67)): "One
+  informative book is heavy, and one is light" comes out strictly true,
+  and he explains its oddness by an implicature.
+
+## Gotham (2022), "Property inheritance, deferred reference and copredication", *Journal of Semantics* 39: 87-116
+
+Read in full. The reply to Liebesman & Magidor (2017, 2019).
+
+- **Loose talk** (§6.4, pp. 108-111): "Three informative books are heavy"
+  strictly needs double distinctness. Where speakers do not care about
+  texts, *informative* can lose its criterion within its pragmatic halo,
+  so three copies of one text are close enough. *Different* blocks this.
+  He follows Lasersohn (false but close enough), and notes that truth
+  relative to a level of precision is an alternative (n. 27).
+- "Most" is not discussed.
 
 ## Sutton (2024), "Individuation criteria and copredication: modification in context", *Proceedings of Sinn und Bedeutung* 28: 876-894
 
@@ -560,23 +630,23 @@ continues.
   "three damaged books are insightful", "three insightful, damaged
   books" and "three damaged and insightful books" resist that reading
   (exx. (6)-(9)).
-- She also finds the anthology reading (two texts in one volume) "at the
-  very least highly contextually restricted" (p. 877, n. 1), siding
+- Sutton also finds the anthology reading (two texts in one volume) "at the
+  very least highly contextually restricted" (p. 877, n. 2), siding
   with Chatzikyriakidis & Luo (2018, n. 4).
 
 For Paper A (relevant to the experiment's design):
 
-- In our terms, her lexical QUD picks the family of criteria: {volume},
-  {text}, or {volume, text} (`count2`). Her prediction 1 says neutral
+- In our terms, Sutton's lexical QUD picks the family of criteria: {volume},
+  {text}, or {volume, text} (`count2`). Prediction 1 says neutral
   contexts give the two-criteria family, which breaks the law in our
-  scenario. Her prediction 2 says a prominent QUD gives one criterion,
-  which obeys it. So her account predicts that context *switches the
+  scenario. Prediction 2 says a prominent QUD gives one criterion,
+  which obeys it. So the account predicts that context *switches the
   law on and off*. That is a sharper test than a single count. The
   protocol gets a neutral and a QUD condition.
-- Her word-order and modifier effects mean every item must be matched
-  in structure across conditions. Her *memorise* / *tear out* pair
+- The word-order and modifier effects mean every item must be matched
+  in structure across conditions. The *memorise* / *tear out* pair
   gives a within-item manipulation of the predicted criterion.
-- Her n. 1 bears on our scenario, which relies on the anthology (B and
+- Sutton's n. 2 bears on our scenario, which relies on the anthology (B and
   C are two books in one volume). The protocol already records which
   reading participants report.
 
@@ -695,7 +765,8 @@ here (not formalized), and what is only reported.
     `validM_iff` (`TranslationMulti.lean`) extends it to nouns with
     several criteria, which covers copredicated numerals: with two
     criteria "at least n" is Gotham's non-compressibility by PHYS and by
-    INFO. Other determiners under two criteria are our extension.
+    INFO. "Exactly" and "most" are Gotham's too (2014, §3.2); "both"
+    and "neither" under two criteria are our extension.
     Neither Gotham nor C&L state such a correspondence; Gotham's
     critique of C&L (2015) and C&L's (2018) reply compare them on
     examples.
@@ -789,12 +860,9 @@ here (not formalized), and what is only reported.
 - **Not yet read:** Gupta (1980); Cooper (2011), "Copredication,
   quantification and frames", LACL 2011, LNCS 6736: 64-79 (the PDF
   supplied was Chatzikyriakidis & Luo 2015 again). Of Asher (2011), only
-  ch. 5, pp. 146-159. Also, cited by Liebesman & Magidor (2026):
-  Gotham (2022), "Property inheritance, deferred reference and
-  copredication", *Journal of Semantics* 39: 87-116; Liebesman &
-  Magidor (2019, above); (2023), "Copredication and meaning transfer",
-  *Journal of Semantics* 40: 69-91; (2025), *Property Versatility and
-  Copredication*, OUP (ch. 9 §4 on double distinctness); Mery, Moot &
+  ch. 5, pp. 146-159; of Gotham (2014), only the pages listed above.
+  Also Liebesman & Magidor (2025) apart from ch. 3 (ch. 9 §4 is on
+  double distinctness); Mery, Moot &
   Retoré (2019), "Solving the individuation and counting puzzle with
   λ-DRT and MGL". Graph theory: Harary & Holzmann (1974), Trotter
   (1977), de Werra (1978) (entry above).

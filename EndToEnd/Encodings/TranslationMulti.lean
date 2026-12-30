@@ -23,9 +23,9 @@ volumes and the texts), each book an edge.
   INFO ((11), (14)), and Chatzikyriakidis & Luo's `Three` over their
   dot-setoid (`Criteria.atLeastDot_iff`). "At most `n`" is its negation,
   "no `n + 1` books distinct both ways".
-- "Most", "both", "neither" and "exactly" count by the same function.
-  The literature settles only the numerals; this is the natural
-  extension, not a reading taken from it.
+- "Exactly" and "most" count by the same function, as in Gotham (2014,
+  §3.2, pp. 64-67; his (24) for "most"). "Both" and "neither" do too,
+  which is our addition: we found no entry for them there.
 
 **`validM_iff`.** With each noun counting by a family of criteria
 (`MCModel`, `cM`), an entailment is valid with nouns as types exactly

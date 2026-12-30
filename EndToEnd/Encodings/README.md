@@ -802,10 +802,10 @@ criteria (`MCModel`, `MPCModel`).
   `n`" is double distinctness (`le_countF_bool_iff`): Gotham's
   non-compressibility by PHYS and by INFO, and Chatzikyriakidis & Luo's
   `Three` over their dot-setoid. "At most `n`" is its negation.
-- **The other determiners.** "Most", "both", "neither" and "exactly"
-  count by the same function. The literature settles only the
-  numerals, so this is the natural extension, not a reading taken from
-  it.
+- **The other determiners.** "Exactly" and "most" count by the same
+  function, as in Gotham (2014, §3.2, pp. 64-67; his (24) for "most").
+  "Both" and "neither" do too, which is our addition: we found no entry
+  for them there.
 - **The theorem.** `validM_iff`: with families of criteria, nouns as
   types and the word-by-word translation into nouns as predicates
   validate the same entailments. The constructions are those of
@@ -965,8 +965,8 @@ encodings on that ground.
 - **No axioms.** Lean reports that `provT_iff` depends on no axioms at
   all: not classical choice, not propositional or function
   extensionality. A `#guard_msgs` check fails the build if that changes.
-  The equivalence is a theorem of the bare type theory, so it holds by
-  MTT's own notion of entailment, not only by classical model theory.
+  So it does not depend on classical model theory. The proof is in
+  Lean's type theory, not Luo's MTT, and has not been carried over.
 
 ## Type checking stays decidable (`TypeCheck.lean`, CI run 38802195701)
 

@@ -63,7 +63,7 @@ which obeys the law. If every text has one copy, the symmetric argument
 gives the same (not formalized). So no scenario can separate DD from one criterion
 without both a text with two copies and a volume with two texts.
 
-The second is the reading that Sutton (2024, p. 877, n. 1) and
+The second is the reading that Sutton (2024, p. 877, n. 2) and
 Chatzikyriakidis & Luo (2018, n. 4) find marginal. The protocol must
 make it salient (an omnibus with two title pages, described as "two
 novels in one binding"). It must also check that participants count B

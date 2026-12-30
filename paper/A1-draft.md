@@ -492,9 +492,15 @@ count is the size of a largest matching.
 - "At least n" is then double distinctness (`le_countF_bool_iff`). That
   is Gotham's non-compressibility by PHYS and by INFO, and
   Chatzikyriakidis & Luo's `Three` over a dot-setoid (§13).
-- "At most", "exactly", "most", "both" and "neither" count by the same
-  function. The literature settles only the numerals, so this is our
-  extension.
+- "At most", "exactly" and "most" count by the same function. This
+  follows Gotham (2014, §3.2, pp. 64-67). He builds "fewer than n" and
+  "exactly n" from "at least n" and "more than n", and gives "most" the
+  truth conditions we use: more than half of the restrictor's count,
+  with both counts taken under the same criteria (his (24)). He takes
+  those criteria from the restrictor and the scope together, as §8.3
+  does. "At most n" is the negation of "more than n".
+- "Both" and "neither" are our addition: they require the noun's count
+  to be 2. We found no entry for them in Gotham (2014).
 
 **Theorem 8.2 (`validM_iff`).** With families of criteria, nouns as
 types and the word-by-word translation into nouns as predicates
@@ -569,9 +575,10 @@ iff it is derivable with nouns as predicates.
 
 `#print axioms provT_iff` reports no axioms: not classical choice, not
 propositional or function extensionality. A `#guard_msgs` check fails
-the build if that changes. The equivalence is therefore a theorem of
-the bare type theory, so it holds by MTT's own notion of entailment, not
-only by classical model theory.
+the build if that changes. So for these determiners the equivalence
+does not depend on classical model theory. It is proved in Lean's type
+theory, where a derivation is a Lean proof. Lean's theory is not Luo's
+MTT, and we have not carried the proof over to it.
 
 *Proof idea.* A typed context is shadowed by a predicate context
 (`TCtx.shadow_eval`) and a predicate context lifted to a typed one
@@ -1294,11 +1301,11 @@ lexical choice. It is never nouns being types.
 - **Dependent Type Semantics.** Bekki (2014); Tanaka, Mineshima & Bekki
   (2015). §15.2's D encoding is theirs in spirit: the anaphora saving
   of MTT is owed to dependent types.
-- **Copredication.** Gotham (2017, 2022 [not read]); Liebesman &
-  Magidor (2017, 2019 [not read], 2023 [not read], 2025 [not read],
-  2026); Sutton (2024); Bahramian, Nematollahi & Sabry (2017). The
-  debate over whether double distinctness is the right meaning is taken
-  up in A2. Our setoid result concerns C&L (2018) only.
+- **Copredication.** Gotham (2014, 2017, 2022); Liebesman & Magidor
+  (2017, 2019, 2023, 2025 [ch. 3 read], 2026); Sutton (2024);
+  Bahramian, Nematollahi & Sabry (2017). The debate over whether double
+  distinctness is the right meaning is taken up in A2. Our setoid result
+  concerns C&L (2018) only.
 - **FraCoq.** Bernardy & Chatzikyriakidis (2017) state FraCaS with
   nouns as predicates and leave the comparison open (n. 2); §15 is
   that comparison over the problems our pipeline reaches.
@@ -1320,9 +1327,9 @@ lexical choice. It is never nouns being types.
 3. **Per-frame characterization.** Theorem 6.1 quantifies over all verb
    interpretations; it does not say which entailments separate the
    encodings for fixed verbs.
-4. **Our reconstruction.** The labelling rule of §8.3 and the
-   determiners other than numerals under two criteria (§8.2) are our
-   extensions, not the literature's.
+4. **Our reconstruction.** The labelling rule of §8.3, and "both" and
+   "neither" under two criteria (§8.2), are our extensions, not the
+   literature's.
 5. **Coercion systems** (Asher 2011; Retoré 2013; Luo's coercive
    subtyping) are not compared. Copredication is stated by hand with
    dot types.
@@ -1335,8 +1342,8 @@ lexical choice. It is never nouns being types.
 8. **The undecidability claim** for (*) as a typing rule is C&L's and is
    not checked here.
 9. **Not read:** Gupta (1980); Cooper (2011); most of Asher (2011);
-   Gotham (2022); Liebesman & Magidor (2019, 2023, 2025); Mery, Moot &
-   Retoré (2019).
+   parts of Gotham (2014); Liebesman & Magidor (2025) apart from ch. 3;
+   Mery, Moot & Retoré (2019).
 
 ---
 
@@ -1406,11 +1413,12 @@ checked.
 - Geach, P. T. (1962). *Reference and Generality*. Cornell University
   Press. [not read; cited for the notion]
 - Gotham, M. (2014). Copredication, quantification and individuation.
-  PhD thesis, UCL. [not read]
+  PhD thesis, UCL. (Pp. 28-47, 61-91, 95-107, 118-125 and 157-161
+  read.)
 - Gotham, M. (2017). Composing criteria of individuation in
   copredication. *Journal of Semantics* 34: 333-371.
 - Gotham, M. (2022). Property inheritance, deferred reference and
-  copredication. *Journal of Semantics* 39: 87-116. [not read]
+  copredication. *Journal of Semantics* 39: 87-116.
 - Gupta, A. (1980). *The Logic of Common Nouns*. Yale University Press.
   [not read]
 - Landman, F. (2020). *Iceberg Semantics for Mass Nouns and Count
@@ -1419,7 +1427,11 @@ checked.
   inheritance. [Venue to check: *Philosophical Issues* 27?]
 - Liebesman, D. & Magidor, O. (2019). Copredication, counting, and
   criteria of individuation: a response to Gotham. *Journal of
-  Semantics* 36(3): 549-561. [not read]
+  Semantics* 36(3): 549-561.
+- Liebesman, D. & Magidor, O. (2023). Copredication and meaning
+  transfer. *Journal of Semantics* 40: 69-91.
+- Liebesman, D. & Magidor, O. (2025). *Property Versatility and
+  Copredication*. Oxford University Press. (Ch. 3, pp. 64-95, read.)
 - Liebesman, D. & Magidor, O. (2026). What copredication can(not) teach
   us. *Theoretical Linguistics*, advance online,
   doi:10.1515/tl-2026-2002.

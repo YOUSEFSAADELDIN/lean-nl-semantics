@@ -892,7 +892,7 @@ groups:
 P ∩ Q = {B} and P ∪ Q = {A, B, C}.
 
 By Proposition 7.7 the omnibus cannot be avoided. It is the reading
-Sutton (n. 1) and Chatzikyriakidis & Luo (2018, n. 4) find marginal,
+Sutton (n. 2) and Chatzikyriakidis & Luo (2018, n. 4) find marginal,
 so the materials must make it salient: two title pages, "two novels in
 one binding". A manipulation check (§11.5) asks how many books, not
 volumes, the omnibus contains.
