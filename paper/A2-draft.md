@@ -1007,12 +1007,12 @@ from sentence to sentence. Hence:
   counting bases. The laws here are about counting functions, and they
   apply to any of these frameworks with the base, context or criterion
   held fixed.
-- **Copredication.** Asher (2011); Gotham (2014 [not read], 2017, 2022
-  [not read]); Chatzikyriakidis & Luo (2015, 2018); Bahramian et al.
-  (2017); Liebesman & Magidor (2017, 2019 [not read], 2023 [not read],
-  2025 [not read], 2026); Sutton (2024); Mery, Moot & Retoré (2019, not
-  read). Liebesman & Magidor (2025, ch. 9 §4) discuss double
-  distinctness at length and must be read before submission.
+- **Copredication.** Asher (2011); Gotham (2014 [parts read], 2017,
+  2022); Chatzikyriakidis & Luo (2015, 2018); Bahramian et al. (2017);
+  Liebesman & Magidor (2017, 2019, 2023, 2025 [chs. 3 and 9 read],
+  2026); Sutton (2024); Mery, Moot & Retoré (2019, not read). Liebesman
+  & Magidor (2025, §9.4, pp. 234-242) argue at length that the double
+  distinctness hypothesis is false.
 - **Combinatorics.**
   - Coverage functions and their W-transform: Chakrabarty & Huang
     (2012, 2015).
@@ -1047,9 +1047,10 @@ from sentence to sentence. Hence:
 7. **More than two criteria.** Counting by k ≥ 3 criteria is matching in
    k-partite hypergraphs, where König's theorem fails. Nothing is
    claimed for that case.
-8. **Not read:** Gotham (2022); Liebesman & Magidor (2019, 2023, 2025);
-   Mery, Moot & Retoré (2019); Harary & Holzmann (1974); de Werra
-   (1978); Chakrabarty & Huang beyond the abstract.
+8. **Not read:** parts of Gotham (2014); Liebesman & Magidor (2025)
+   apart from chs. 3 and 9; Mery, Moot & Retoré (2019); Harary &
+   Holzmann (1974); de Werra (1978); Chakrabarty & Huang beyond the
+   abstract.
 
 ---
 
@@ -1094,10 +1095,13 @@ submission.
   Programming* 15: 236-238, doi:10.1007/BF01609025. [not seen; title to
   check]
 - Gotham, M. (2012). [cited by C&L 2015 for (18)-(21); not read]
+- Gotham, M. (2014). Copredication, quantification and individuation.
+  PhD thesis, UCL. (Pp. 28-47, 61-91, 95-107, 118-125 and 157-161
+  read.)
 - Gotham, M. (2017). Composing criteria of individuation in
   copredication. *Journal of Semantics* 34: 333-371.
 - Gotham, M. (2022). Property inheritance, deferred reference and
-  copredication. *Journal of Semantics* 39: 87-116. [not read]
+  copredication. *Journal of Semantics* 39: 87-116.
 - Hall, P. (1935). On representatives of subsets. *J. London Math. Soc.*
   10: 26-30. [cited for the theorem, via Mathlib]
 - Harary, F. & Holzmann, C. (1974). Line graphs of bipartite graphs.
@@ -1113,11 +1117,12 @@ submission.
   inheritance. [venue to check]
 - Liebesman, D. & Magidor, O. (2019). Copredication, counting, and
   criteria of individuation: a response to Gotham. *Journal of
-  Semantics* 36(3): 549-561. [not read]
+  Semantics* 36(3): 549-561.
 - Liebesman, D. & Magidor, O. (2023). Copredication and meaning
-  transfer. *Journal of Semantics* 40: 69-91. [not read]
+  transfer. *Journal of Semantics* 40: 69-91.
 - Liebesman, D. & Magidor, O. (2025). *Property Versatility and
-  Copredication*. Oxford University Press. [not read]
+  Copredication*. Oxford University Press. (Ch. 3, pp. 64-95, and ch. 9,
+  pp. 219-259, read.)
 - Liebesman, D. & Magidor, O. (2026). What copredication can(not) teach
   us. *Theoretical Linguistics*, advance online,
   doi:10.1515/tl-2026-2002.

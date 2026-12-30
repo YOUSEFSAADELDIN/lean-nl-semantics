@@ -568,10 +568,42 @@ predicate, as Gotham (2022) does for "one book is on the shelf".
   not experimental evidence, and it does not concern "most".
 - "Most" is not discussed.
 
-## Liebesman & Magidor (2025), *Property Versatility and Copredication*, OUP, ch. 3, "Gotham's theory of copredication", pp. 64-95
+## Liebesman & Magidor (2025), *Property Versatility and Copredication*, OUP, ch. 9, "Detailed case studies", pp. 219-259
 
-Read: ch. 3 only. Ch. 9, §4 gives their full case against double
-distinctness and has not been read.
+Read in full.
+
+- **Against double distinctness** (§4, pp. 234-242). Their claim is that
+  "the double-distinctness hypothesis is false" (p. 235). They add that
+  their view could generate such readings, but should not (n. 10, §4.1).
+- **Two versions** (p. 237). On the first, a book must share its text
+  with no other volume. On Gotham's, only the counted plurality must be
+  distinct both ways. The first already fails on "at least three".
+- **"Exactly"** (pp. 238-239). With two copies of *War and Peace* and one
+  each of two other Tolstoy novels, Gotham's theory makes "exactly three
+  wrinkled books are by Tolstoy" true ((42)). With ten of *War and Peace*
+  and two of *Wuthering Heights*, it makes "exactly one..." true ((43)).
+  They judge both "clearly false".
+- **"At most"** (p. 239). They call his prediction of "at most three"
+  wrong for the first shelf, but only "as long as 'book' receives its
+  p-book meaning". Read as texts, none is wrinkled on their view, so "at
+  most" would be true. "Exactly" is the clean counterexample.
+- **The Granger example** (§4.3, pp. 239-240). To their ear it can be
+  true of three copies of one text. If not, memorizing a volume may
+  require learning its text for the first time.
+- **Why it seems right** (§4.4, p. 241). The three judgments offered for
+  double distinctness can come from two different readings of 'book'. One
+  reading that gives all three has not been shown.
+- **The default, again** (§7, p. 248). Out of context it is "more
+  natural" to read *book* as a volume. This is still their judgment, not
+  experimental evidence.
+- **Stretched predicates** (§8, pp. 249-259). In special contexts
+  "wrinkled" can shift to "has a wrinkled copy" and be true of a text
+  (p. 253). The same text is still hard to call "both wrinkled and
+  unwrinkled" (n. 29). So a "true" answer to "most books are informative
+  and damaged" would not by itself favour double distinctness.
+- "Most" is not discussed.
+
+## Liebesman & Magidor (2025), *Property Versatility and Copredication*, OUP, ch. 3, "Gotham's theory of copredication", pp. 64-95
 
 - **Against double distinctness** (pp. 80-81, (21)): ten wrinkled copies
   of *War and Peace* and two of *Wuthering Heights*. "Exactly one
@@ -591,11 +623,19 @@ Read: pp. 28-47, 61-91, 95-107, 118-125 and 157-161.
   is (24): some plurality that is P and Q and distinct under the
   criteria of both is larger than half of every plurality of P's
   distinct under those criteria. That is our `most` over `countF`. "Other
-  proportional quantifiers should be similarly definable" (p. 67). "All"
-  and "every" use no criterion.
+  proportional quantifiers should be similarly definable" (p. 67), with a
+  footnote (n. 2) to "the note of caution in Section 3.6.1". That section
+  (pp. 84-85) asks whether the noun's modifier alone sometimes sets the
+  criterion. "All" and "every" use no criterion.
 - **An entailment as a test** (pp. 101-102, (18)-(21)): "Fred picked up
   and mastered three books" entails "Fred picked up three books", and he
-  counts it against Asher's theory that it does not predict this.
+  counts it against Asher's theory that it does not predict this. (Also
+  2017, p. 360, (122)-(125).) It holds for "at least n". It fails for his
+  "most": with one text in two copies, picking up one copy and mastering
+  the text is picking up and mastering most books (1 of 1) but not
+  picking up most books (1 of 2). The 2017 article does not discuss
+  "most". This does not bear on his case against Asher, since he first
+  rejects the affirmative sentence itself for three copies of one text.
 - **One text, one heavy and one light copy** (pp. 79-80, (67)): "One
   informative book is heavy, and one is light" comes out strictly true,
   and he explains its oddness by an implicature.
@@ -865,8 +905,7 @@ here (not formalized), and what is only reported.
   quantification and frames", LACL 2011, LNCS 6736: 64-79 (the PDF
   supplied was Chatzikyriakidis & Luo 2015 again). Of Asher (2011), only
   ch. 5, pp. 146-159; of Gotham (2014), only the pages listed above.
-  Also Liebesman & Magidor (2025) apart from ch. 3 (ch. 9 §4 is on
-  double distinctness); Mery, Moot &
+  Also Liebesman & Magidor (2025) apart from chs. 3 and 9; Mery, Moot &
   Retoré (2019), "Solving the individuation and counting puzzle with
   λ-DRT and MGL". Graph theory: Harary & Holzmann (1974), Trotter
   (1977), de Werra (1978) (entry above).

@@ -502,8 +502,9 @@ count is the size of a largest matching.
 - "Both" and "neither" are our addition to his treatment: they require
   the noun's count to be 2. We found no entry for them in Gotham (2014),
   and have not checked the wider literature.
-- "Most" has two consequences under several criteria that a reader may
-  not expect. They are in §18, item 10.
+- "Exactly", "at most" and "most" have consequences under several
+  criteria that a reader may not expect, and "exactly" has a published
+  counterexample. They are in §18, item 10.
 
 **Theorem 8.2 (`validM_iff`).** With families of criteria, nouns as
 types and the word-by-word translation into nouns as predicates
@@ -1305,7 +1306,7 @@ lexical choice. It is never nouns being types.
   (2015). §15.2's D encoding is theirs in spirit: the anaphora saving
   of MTT is owed to dependent types.
 - **Copredication.** Gotham (2014, 2017, 2022); Liebesman & Magidor
-  (2017, 2019, 2023, 2025 [ch. 3 read], 2026); Sutton (2024);
+  (2017, 2019, 2023, 2025 [chs. 3 and 9 read], 2026); Sutton (2024);
   Bahramian, Nematollahi & Sabry (2017). The debate over whether double
   distinctness is the right meaning is taken up in A2. Our setoid result
   concerns C&L (2018) only.
@@ -1345,13 +1346,24 @@ lexical choice. It is never nouns being types.
 8. **The undecidability claim** for (*) as a typing rule is C&L's and is
    not checked here.
 9. **Not read:** Gupta (1980); Cooper (2011); most of Asher (2011);
-   parts of Gotham (2014); Liebesman & Magidor (2025) apart from ch. 3;
-   Mery, Moot & Retoré (2019).
-10. **"Most" under several criteria.** Our "most" is Gotham's (2014,
-    (24)). Each of its counts is the size of a largest set of books
-    distinct under every criterion, and two counts may select different
-    copies of one text. Take one informative text in two copies, one of
-    them damaged.
+   parts of Gotham (2014); Liebesman & Magidor (2025) apart from chs. 3
+   and 9; Mery, Moot & Retoré (2019).
+10. **"Exactly", "at most" and "most" under several criteria.** These
+    follow Gotham (2014, (23)-(24)) and inherit what his definitions
+    predict. Each count is the size of a largest set of books distinct
+    under every criterion.
+
+    *A published objection.* Take ten wrinkled copies of *War and Peace*
+    and two of *Wuthering Heights*. Our "exactly one wrinkled book is by
+    Tolstoy" is true, as Gotham's is. Liebesman & Magidor (2025, pp.
+    80-81 and 238-239) judge it clearly false, and argue from such cases
+    that sentences like these do not count by both criteria at all. "At
+    most one" comes out true too, but it is a weaker test: they object to
+    "at most" only where "book" means a volume (p. 239). Where it means a
+    text, no text is wrinkled on their view, and "at most one" is true.
+
+    *"Most".* Two counts may select different copies of one text. Take
+    one informative text in two copies, one of them damaged.
     - *Both majorities hold.* "Most books are informative and damaged"
       and "most books are informative and not damaged" are both true, in
       §8.2 and in §8.3.
@@ -1359,10 +1371,19 @@ lexical choice. It is never nouns being types.
       criteria (§8.3), "most books are damaged" counts copies and is
       false, though "most books are informative and damaged" is true.
       With a noun's criteria fixed (§8.2) this does not happen.
+    - *An entailment that holds for numerals.* Gotham (2017, p. 360,
+      (122)-(125)) requires "John picked up and mastered three books" to
+      entail "John picked up three books". It does for "at least n",
+      here and in his system. It does not for this "most" when the
+      predicates choose the criteria (§8.3). Take one text in two
+      copies, where John picks up one copy and masters the text: he
+      picked up and mastered most books (one of one), but did not pick
+      up most books (one of two).
 
-    These are consequences of the definition, worked out by hand and not
-    among the theorems checked in Lean. Whether they fit English is
-    unresolved. The equivalence theorems do not depend on it.
+    These are consequences of the definitions, worked out by hand and
+    not among the theorems checked in Lean. Whether those for "most" fit
+    English is unresolved. The equivalence theorems do not depend on any
+    of this.
 
 ---
 
@@ -1450,7 +1471,8 @@ checked.
 - Liebesman, D. & Magidor, O. (2023). Copredication and meaning
   transfer. *Journal of Semantics* 40: 69-91.
 - Liebesman, D. & Magidor, O. (2025). *Property Versatility and
-  Copredication*. Oxford University Press. (Ch. 3, pp. 64-95, read.)
+  Copredication*. Oxford University Press. (Ch. 3, pp. 64-95, and ch. 9,
+  pp. 219-259, read.)
 - Liebesman, D. & Magidor, O. (2026). What copredication can(not) teach
   us. *Theoretical Linguistics*, advance online,
   doi:10.1515/tl-2026-2002.
