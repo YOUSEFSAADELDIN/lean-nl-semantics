@@ -499,8 +499,11 @@ count is the size of a largest matching.
   with both counts taken under the same criteria (his (24)). He takes
   those criteria from the restrictor and the scope together, as §8.3
   does. "At most n" is the negation of "more than n".
-- "Both" and "neither" are our addition: they require the noun's count
-  to be 2. We found no entry for them in Gotham (2014).
+- "Both" and "neither" are our addition to his treatment: they require
+  the noun's count to be 2. We found no entry for them in Gotham (2014),
+  and have not checked the wider literature.
+- "Most" has two consequences under several criteria that a reader may
+  not expect. They are in §18, item 10.
 
 **Theorem 8.2 (`validM_iff`).** With families of criteria, nouns as
 types and the word-by-word translation into nouns as predicates
@@ -1327,9 +1330,9 @@ lexical choice. It is never nouns being types.
 3. **Per-frame characterization.** Theorem 6.1 quantifies over all verb
    interpretations; it does not say which entailments separate the
    encodings for fixed verbs.
-4. **Our reconstruction.** The labelling rule of §8.3, and "both" and
-   "neither" under two criteria (§8.2), are our extensions, not the
-   literature's.
+4. **Our reconstruction.** The labelling rule of §8.3 is ours. So are
+   "both" and "neither" under two criteria (§8.2), as an extension of
+   Gotham (2014). We do not claim that no one else has treated them.
 5. **Coercion systems** (Asher 2011; Retoré 2013; Luo's coercive
    subtyping) are not compared. Copredication is stated by hand with
    dot types.
@@ -1344,6 +1347,22 @@ lexical choice. It is never nouns being types.
 9. **Not read:** Gupta (1980); Cooper (2011); most of Asher (2011);
    parts of Gotham (2014); Liebesman & Magidor (2025) apart from ch. 3;
    Mery, Moot & Retoré (2019).
+10. **"Most" under several criteria.** Our "most" is Gotham's (2014,
+    (24)). Each of its counts is the size of a largest set of books
+    distinct under every criterion, and two counts may select different
+    copies of one text. Take one informative text in two copies, one of
+    them damaged.
+    - *Both majorities hold.* "Most books are informative and damaged"
+      and "most books are informative and not damaged" are both true, in
+      §8.2 and in §8.3.
+    - *Dropping a conjunct can fail.* When the predicates choose the
+      criteria (§8.3), "most books are damaged" counts copies and is
+      false, though "most books are informative and damaged" is true.
+      With a noun's criteria fixed (§8.2) this does not happen.
+
+    These are consequences of the definition, worked out by hand and not
+    among the theorems checked in Lean. Whether they fit English is
+    unresolved. The equivalence theorems do not depend on it.
 
 ---
 

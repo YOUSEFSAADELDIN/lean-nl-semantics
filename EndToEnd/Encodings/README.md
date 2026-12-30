@@ -801,11 +801,13 @@ criteria (`MCModel`, `MPCModel`).
 - **Numerals are double distinctness.** With two criteria, "at least
   `n`" is double distinctness (`le_countF_bool_iff`): Gotham's
   non-compressibility by PHYS and by INFO, and Chatzikyriakidis & Luo's
-  `Three` over their dot-setoid. "At most `n`" is its negation.
+  `Three` over their dot-setoid. "At most `n`" is the negation of "at
+  least `n + 1`".
 - **The other determiners.** "Exactly" and "most" count by the same
   function, as in Gotham (2014, §3.2, pp. 64-67; his (24) for "most").
-  "Both" and "neither" do too, which is our addition: we found no entry
-  for them there.
+  "Both" and "neither" do too, which is our addition to his treatment:
+  we found no entry for them there, and have not checked the wider
+  literature.
 - **The theorem.** `validM_iff`: with families of criteria, nouns as
   types and the word-by-word translation into nouns as predicates
   validate the same entailments. The constructions are those of

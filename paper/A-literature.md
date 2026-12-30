@@ -561,8 +561,11 @@ predicate, as Gotham (2022) does for "one book is on the shelf".
   and would not even if every copy were wrinkled. So two physical
   predicates true of the same copies can differ in whether the text has
   the property.
-- **Default** (p. 87). In a neutral context it is "more natural" to read
-  *book* as physical copies, even with "on the shelf".
+- **The authors' intuition about a default** (p. 87). Discussing
+  "Exactly one book is on the shelf. It is also on the counter", they
+  say that in "an entirely neutral context" it is "more natural" to read
+  *book* as physical copies. This is their judgment about one example,
+  not experimental evidence, and it does not concern "most".
 - "Most" is not discussed.
 
 ## Liebesman & Magidor (2025), *Property Versatility and Copredication*, OUP, ch. 3, "Gotham's theory of copredication", pp. 64-95
@@ -766,7 +769,8 @@ here (not formalized), and what is only reported.
     several criteria, which covers copredicated numerals: with two
     criteria "at least n" is Gotham's non-compressibility by PHYS and by
     INFO. "Exactly" and "most" are Gotham's too (2014, §3.2); "both"
-    and "neither" under two criteria are our extension.
+    and "neither" under two criteria are our extension of his treatment
+    (the wider literature has not been checked for them).
     Neither Gotham nor C&L state such a correspondence; Gotham's
     critique of C&L (2015) and C&L's (2018) reply compare them on
     examples.

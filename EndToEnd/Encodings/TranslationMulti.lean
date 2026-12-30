@@ -21,8 +21,8 @@ volumes and the texts), each book an edge.
 - With two criteria, "at least `n`" is double distinctness
   (`le_countF_bool_iff`): Gotham's non-compressibility by PHYS and by
   INFO ((11), (14)), and Chatzikyriakidis & Luo's `Three` over their
-  dot-setoid (`Criteria.atLeastDot_iff`). "At most `n`" is its negation,
-  "no `n + 1` books distinct both ways".
+  dot-setoid (`Criteria.atLeastDot_iff`). "At most `n`" is the
+  negation of "at least `n + 1`": no `n + 1` books distinct both ways.
 - "Exactly" and "most" count by the same function, as in Gotham (2014,
   §3.2, pp. 64-67; his (24) for "most"). "Both" and "neither" do too,
   which is our addition: we found no entry for them there.

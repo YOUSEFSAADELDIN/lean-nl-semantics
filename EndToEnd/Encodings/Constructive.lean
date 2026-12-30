@@ -17,10 +17,11 @@ the two encodings on that ground.
   the context's variables.
 - **Counting without decidability.** "At least `k` `N`s are `P`" says
   there is a list of `k` elements of `N`'s type, each `P`, whose
-  individuals are pairwise distinct (`AtLeastE`). "At most" and
-  "exactly" are its negation and conjunction. This counts individuals,
-  as `validI_iff` does. "Most" and "more ... than" compare two counts
-  and are left to the classical, finite setting.
+  individuals are pairwise distinct (`AtLeastE`). "At most `k`" is the
+  negation of "at least `k + 1`", and "exactly `k`" is "at least `k`"
+  and "at most `k`". This counts individuals, as `validI_iff` does.
+  "Most" and "more ... than" compare two counts and are left to the
+  classical, finite setting.
 - **`provT_iff`.** The fragment (every, some, no, at least, at most and
   exactly `k`; one- and two-place verbs; identity; connectives; nested
   quantifiers) derives the same entailments with nouns as types and
